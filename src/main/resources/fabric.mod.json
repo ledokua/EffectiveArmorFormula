@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "effective_armor",
+  "version": "${version}",
+  "name": "Effective Armor Formula",
+  "description": "Replaces Minecraft's default armor calculation with the popular 'Effective Health' formula, making armor more intuitive and compatible with other mods.",
+  "authors": [
+    "LeDok"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/effective_armor/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.ledok.effectivearmor.EffectiveArmorFormulaMod"
+    ]
+  },
+  "mixins": [
+    "effective_armor.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": ">=1.20.0"
+  }
+}
